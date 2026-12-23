@@ -2422,21 +2422,11 @@ textarea:focus {
 .dedication__corner--tl { top: 7px; left: 7px; border-width: 1px 0 0 1px; }
 .dedication__corner--br { right: 7px; bottom: 7px; border-width: 0 1px 1px 0; }
 
-.dedication__label {
-  color: var(--gold);
-  font-family: var(--serif-zh);
-  font-size: 9px;
-  font-weight: 300;
-  letter-spacing: 0.3em;
-  opacity: 0.82;
-}
-
 .dedication__row {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
   gap: 0 8px;
-  margin-top: 8px;
   line-height: 1.15;
 }
 
